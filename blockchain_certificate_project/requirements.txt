@@ -1,0 +1,4 @@
+streamlit>=1.40,<2
+web3>=7.0,<8
+eth-tester[py-evm]
+py-solc-x>=2.0
