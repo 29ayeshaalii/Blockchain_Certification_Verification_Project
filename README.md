@@ -9,7 +9,7 @@
 - The contract stores a fingerprint and metadata, not personal student details.
 
 ## Requirements
-- Windows 10/11, macOS, or Linux
+- Windows, macOS, or Linux
 - Python 3.10 or newer
 - Internet access for the first run so `py-solc-x` can download Solidity compiler 0.8.20
 
